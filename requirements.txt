@@ -1,0 +1,8 @@
+torch
+torchvision
+gradio
+albumentations
+opencv-python-headless
+timm
+numpy
+xgboost
